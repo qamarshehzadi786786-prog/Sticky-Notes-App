@@ -1,0 +1,37 @@
+body{
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+#container{
+    width: 300px;
+    /* height: 120px; */
+    padding: 25px;
+    border-radius: 15px;
+    text-align: center;
+    background-color: rgb(75, 145, 173);
+}
+#notes{
+   
+    /* margin-top: 10px; */
+    display: flex;
+    flex-direction: column;
+   
+    
+}
+.delete{
+    width: 60px;
+    height: 20px;
+
+    border-radius: 2px gray;
+    cursor: pointer;
+    font-size: 12px;
+}
+#notes p{
+    margin-left: 30px;
+    display: flex;
+    align-items: center;
+   
+}
